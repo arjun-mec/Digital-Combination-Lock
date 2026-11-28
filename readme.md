@@ -2,6 +2,10 @@
 
 This repository contains Verilog code for a 3-bit combinational lock implemented using D flip-flops and a simple logic gate. The lock unlocks when a specific 3-bit sequence (011) is entered. The lock status is indicated by `lock_led` (1 for locked, 0 for unlocked) and `unlock_led` (inverse of `lock_led`).
 
+## Boolean Board
+
+<img width="3036" height="2340" alt="DCL-Export" src="https://github.com/user-attachments/assets/93dc04dd-d66f-4e29-84ba-8c9d3f0c22da" />
+
 ## Implementation
 
 The lock is designed using a 3-bit shift register built from `dff_7474` modules (representing a D flip-flop with preset and clear). The output of the shift register is fed into a combinational logic circuit that checks for the unlock sequence.
@@ -39,3 +43,4 @@ The lock is designed using a 3-bit shift register built from `dff_7474` modules 
 ## Simulation Output
 
 ![Simulation Output from GTKWave](SimulationOutput.png)
+
